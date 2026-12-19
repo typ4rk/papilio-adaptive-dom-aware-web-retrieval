@@ -1,0 +1,6 @@
+node_modules/
+.papilio-data/
+work/
+outputs/
+*.log
+.env

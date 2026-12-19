@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "papilio-web-retrieval": {
+      "command": "node",
+      "args": ["C:/Users/typ4rk/Documents/Codex/2026-12-19/papilio-adaptive-dom-aware-web-retrieval/src/mcp-server.js"]
+    }
+  }
+}
